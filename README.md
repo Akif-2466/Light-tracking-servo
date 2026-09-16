@@ -26,6 +26,8 @@ Reused wiring/code from school project.
 ## How it works
 [Forklaring av P-regulator]
 
+1. Kobler fototransistor i breadboard, fra lange pinnen er det jumper kabel til 5v. Korte pinnen er det jumper kabel til et port i kretskortet
+
 ## Wiring
 [Bilde fra images/]
 

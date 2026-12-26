@@ -1,35 +1,35 @@
 # Light-tracking-servo
-Two-sensor light-tracking system using a P-controller, built on Arduino Uno. Upgrade from a basic one-sensor light follower to closed-loop differential control.
-
-
-
-# Light-tracking-servo
 
 Two-sensor light-tracking system using a P-controller, built on Arduino Uno.
+An upgrade from a basic one-sensor light follower to closed-loop differential control.
 
-## Progress log
+## Status
 
-### Step 1: Single-sensor baseline (done)
-Reused wiring/code from school project.
+Work in progress. Hardware wiring and sensor testing stage.
 
-### Step 2: Second sensor + differential reading (in progress)
-- Added second fototransistor
-- Reading both sensors, computing difference
-- Next: implement P-controller logic for servo
+## Roadmap
+
+- [ ] Step 1: Wire one phototransistor with a 1kΩ resistor (voltage divider) and read the value on A0 over Serial
+- [ ] Step 2: Add a second phototransistor and compute the difference between the two readings
+- [ ] Step 3: Add a servo and implement a P-controller driven by the difference
+- [ ] Step 4: Log data over Serial with Python and plot the results
+- [ ] Step 5 (optional): Extend to two axes (pan + tilt)
 
 ## Hardware
+
 - Arduino Uno
-- 2x Fototransistor
+- 2x phototransistor
 - 2x 1kΩ resistor
 - Servo (SM-S2309S)
 
-## How it works
-[Forklaring av P-regulator]
-
-1. Kobler fototransistor i breadboard, fra lange pinnen er det jumper kabel til 5v. Korte pinnen er det jumper kabel til et port i kretskortet
-
 ## Wiring
-[Bilde fra images/]
+
+To be added (photo/diagram in `images/`).
+
+## How it works
+
+To be added once the controller is implemented.
 
 ## Results
-[Graf fra data/]
+
+To be added (plots in `data/`).

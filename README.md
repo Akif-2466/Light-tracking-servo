@@ -28,7 +28,7 @@ Work in progress. Hardware wiring and sensor testing stage.
 - Other end of resistor → GND
 ![Step 1 wiring](images/step1_wiring.png)
 
-#Code:
+## Code
 [arduino/step1_sensor_test/step1_sensor_test.ino]
 
 ## How it works

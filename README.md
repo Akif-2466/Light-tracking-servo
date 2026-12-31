@@ -29,7 +29,7 @@ Work in progress. Hardware wiring and sensor testing stage.
 ![Step 1 wiring](images/step1_wiring.png)
 
 ## Code
-arduino/step1_sensor_test/step1_sensor_test.ino
+[step1_sensor_test.ino](arduino/step1_sensor_test/step1_sensor_test.ino)
 
 ## How it works
 

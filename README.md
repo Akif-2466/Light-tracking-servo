@@ -19,11 +19,13 @@ Work in progress. Hardware wiring and sensor testing stage.
 
 - Arduino Uno
 - 2x phototransistor
-- 2x 1kΩ resistor
+- 2x 10kΩ resistor
 - Servo (SM-S2309S)
 
 ## Wiring
-
+- Phototransistor long leg (collector) → 5V
+- Short leg (emitter) → row with 10kΩ resistor and wire to A0
+- Other end of resistor → GND
 ![Step 1 wiring](images/step1_wiring.png)
 
 ## How it works

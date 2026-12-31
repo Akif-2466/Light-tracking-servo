@@ -32,8 +32,6 @@ To be added once the controller is implemented.
 
 ## Results
 
-## Results
-
 ### Step 1: Sensor test (A0, Serial Monitor)
 
 Raw ADC readings (0-1023) with different series resistors:
@@ -44,4 +42,4 @@ Raw ADC readings (0-1023) with different series resistors:
 | Hand over sensor | 0 | 0 | 0 |
 | Phone flashlight | 28 | 320 | 1021 |
 
-Conclusion: [which resistor gives a better range, and why]
+Conclusion: [A larger series resistor gives a larger voltage swing for the same photocurrent. 1kΩ was too insensitive in room light, 100kΩ saturated under the phone flashlight, and 10kΩ covered the range without saturating, so it is used on both sensors in step 2.]

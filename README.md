@@ -9,7 +9,7 @@ Work in progress. Hardware wiring and sensor testing stage.
 
 ## Roadmap
 
-- [ ] Step 1: Wire one phototransistor with a 1kΩ resistor (voltage divider) and read the value on A0 over Serial
+- [x] Step 1: Wire one phototransistor with a 1kΩ resistor (voltage divider) and read the value on A0 over Serial
 - [ ] Step 2: Add a second phototransistor and compute the difference between the two readings
 - [ ] Step 3: Add a servo and implement a P-controller driven by the difference
 - [ ] Step 4: Log data over Serial with Python and plot the results

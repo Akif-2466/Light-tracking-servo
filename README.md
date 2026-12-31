@@ -27,9 +27,11 @@ Work in progress. Hardware wiring and sensor testing stage.
 - Short leg (emitter) → row with 10kΩ resistor and wire to A0
 - Other end of resistor → GND
 ![Step 1 wiring](images/step1_wiring.png)
+![Step 2 wiring](images/step2_wiring.jpg)
 
 ## Code
 [step1_sensor_test.ino](arduino/step1_sensor_test/step1_sensor_test.ino)
+[step2_two_sensors.ino](arduino/step2_two_sensors/step2_two_sensors.ino)
 
 ## How it works
 

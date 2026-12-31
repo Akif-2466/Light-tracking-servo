@@ -20,7 +20,7 @@ Work in progress. Hardware wiring and sensor testing stage.
 - Arduino Uno
 - 2x phototransistor
 - 10kΩ resistor
-- 67kΩ resistor
+- 68kΩ resistor
 - Servo (SM-S2309S)
 
 ## Wiring

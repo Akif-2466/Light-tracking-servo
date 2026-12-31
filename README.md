@@ -24,7 +24,7 @@ Work in progress. Hardware wiring and sensor testing stage.
 
 ## Wiring
 
-To be added (photo/diagram in `images/`).
+![Step 1 wiring](images/step1_wiring.png)
 
 ## How it works
 

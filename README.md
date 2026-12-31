@@ -32,8 +32,6 @@ Work in progress. Hardware wiring and sensor testing stage.
 ## Code
 [step1_sensor_test.ino](arduino/step1_sensor_test/step1_sensor_test.ino)
 
-------------------------------------------------------------------------
-
 [step2_two_sensors.ino](arduino/step2_two_sensors/step2_two_sensors.ino)
 
 ## How it works

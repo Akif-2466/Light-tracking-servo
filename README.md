@@ -32,4 +32,16 @@ To be added once the controller is implemented.
 
 ## Results
 
-To be added (plots in `data/`).
+## Results
+
+### Step 1: Sensor test (A0, Serial Monitor)
+
+Raw ADC readings (0-1023) with different series resistors:
+
+| Condition | 1kΩ | 10kΩ |
+|---|---|---|
+| Room light | ... | ... |
+| Hand over sensor | ... | ... |
+| Phone flashlight | ... | ... |
+
+Conclusion: [which resistor gives a better range, and why]

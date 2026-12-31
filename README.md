@@ -28,6 +28,9 @@ Work in progress. Hardware wiring and sensor testing stage.
 - Other end of resistor → GND
 ![Step 1 wiring](images/step1_wiring.png)
 
+#Code:
+[arduino/step1_sensor_test/step1_sensor_test.ino]
+
 ## How it works
 
 To be added once the controller is implemented.
@@ -44,4 +47,4 @@ Raw ADC readings (0-1023) with different series resistors:
 | Hand over sensor | 0 | 0 | 0 |
 | Phone flashlight | 28 | 320 | 1021 |
 
-Conclusion: Conclusion: A larger resistor gives a larger voltage for the same photocurrent. 1kΩ gave 0 in room light, which is too insensitive, and 100kΩ almost saturated (1021) under the phone flashlight. 10kΩ gave a good range, so I will use it on both sensors in step 2.
+Conclusion: A larger resistor gives a larger voltage for the same photocurrent. 1kΩ gave 0 in room light, which is too insensitive, and 100kΩ almost saturated (1021) under the phone flashlight. 10kΩ gave a good range, so I will use it on both sensors in step 2.

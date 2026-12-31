@@ -42,4 +42,4 @@ Raw ADC readings (0-1023) with different series resistors:
 | Hand over sensor | 0 | 0 | 0 |
 | Phone flashlight | 28 | 320 | 1021 |
 
-Conclusion: [A larger series resistor gives a larger voltage swing for the same photocurrent. 1kΩ was too insensitive in room light, 100kΩ saturated under the phone flashlight, and 10kΩ covered the range without saturating, so it is used on both sensors in step 2.]
+Conclusion: [ When resistor is larger, will it give larger voltage for the same photocurrent. 1kΩ was not enough and 100kΩ was to high, but 10kΩ was a great amount of resistor so i will use that on oth sensors i step 2.]

@@ -40,8 +40,8 @@ Raw ADC readings (0-1023) with different series resistors:
 
 | Condition | 1kΩ | 10kΩ |
 |---|---|---|
-| Room light | ... | ... |
-| Hand over sensor | ... | ... |
-| Phone flashlight | ... | ... |
+| Room light | 0 | ... |
+| Hand over sensor | 0 | ... |
+| Phone flashlight | 28 | ... |
 
 Conclusion: [which resistor gives a better range, and why]

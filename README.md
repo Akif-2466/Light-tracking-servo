@@ -39,7 +39,7 @@ To be added once the controller is implemented.
 Raw ADC readings (0-1023) with different series resistors:
 
 | Condition | 1kΩ | 10kΩ | 100kΩ | 
-|---|---|---|
+|---|---|---|---|
 | Room light | 0 | 42 | 318 |
 | Hand over sensor | 0 | 0 | 0 |
 | Phone flashlight | 28 | 320 | 1021 |

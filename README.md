@@ -48,3 +48,17 @@ Raw ADC readings (0-1023) with different series resistors:
 | Phone flashlight | 28 | 320 | 1021 |
 
 Conclusion: A larger resistor gives a larger voltage for the same photocurrent. 1kΩ gave 0 in room light, which is too insensitive, and 100kΩ almost saturated (1021) under the phone flashlight. 10kΩ gave a good range, so I will use it on both sensors in step 2.
+
+
+
+### Step 2: two Sensors (A0, , A2, Serial Monitor)
+
+Raw ADC readings (0-1023) with different series resistors:
+
+| Condition | A (A0) | B (A2) |  
+|---|---|---|
+| Room light | 384 | 0 |
+| Hand over sensor | 41 | 0 |
+| Phone flashlight | 1005 | 120 | 
+
+Conclusion: A larger resistor gives a larger voltage for the same photocurrent. 1kΩ gave 0 in room light, which is too insensitive, and 100kΩ almost saturated (1021) under the phone flashlight. 10kΩ gave a good range, so I will use it on both sensors in step 2.
